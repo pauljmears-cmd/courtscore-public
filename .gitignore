@@ -1,0 +1,20 @@
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# Team logos are trademarks of their teams/leagues: they live only in the
+# private repo (courtscore-private), never in this public one.
+firmware/CourtScore/team_logos.h
+team_logos/
+**/make_team_logos.py
+
+# Secrets
+.env
+*.key
+
+# Xcode / macOS
+xcuserdata/
+DerivedData/
+.DS_Store
