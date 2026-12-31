@@ -26,8 +26,8 @@ struct PanelProfile {
 enum Variant : uint8_t { VAR_INDOOR = 0, VAR_OUTDOOR = 1, VAR_COUNT };
 
 constexpr PanelProfile PANELS[VAR_COUNT] = {
-  // INDOOR: the P4 64x32 panel used during prototyping
-  { "INDOOR",  1, HUB75_I2S_CFG::SHIFTREG, HUB75_I2S_CFG::HZ_8M,  true, 1, 60,  100, false },
+  // INDOOR: two P4 64x32 panels chained side by side (128x32)
+  { "INDOOR",  2, HUB75_I2S_CFG::SHIFTREG, HUB75_I2S_CFG::HZ_8M,  true, 1, 60,  100, false },
   // OUTDOOR: TODO - replace with the settings from your outdoor prototype
   { "OUTDOOR", 1, HUB75_I2S_CFG::FM6126A,  HUB75_I2S_CFG::HZ_8M,  true, 2, 90,  100, false },
 };
